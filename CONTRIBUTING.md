@@ -42,4 +42,4 @@ cargo install cargo-deb
 cargo deb
 ```
 
-The package appears in `target/debian/`. Pushing a `v*` tag makes GitHub Actions run the tests, build the package and attach it to a new release.
+The package appears in `target/debian/`. Pushing a `v*` tag makes GitHub Actions run the tests, build the package and attach it to a new release together with `SHA256SUMS` and a build provenance attestation.

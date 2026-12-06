@@ -37,11 +37,14 @@ Select an area of the screen or text in any window, press a shortcut and get the
 
 Lexpeek requires Ubuntu 26.04 or newer with GNOME on Wayland and the top bar indicator extension, which Ubuntu enables by default.
 
-Download `lexpeek_*.deb` from the [latest release](https://github.com/nihilmagnum/lexpeek/releases/latest) and install it:
+Download `lexpeek_*.deb` and `SHA256SUMS` from the [latest release](https://github.com/nihilmagnum/lexpeek/releases/latest), check the package and install it:
 
 ```sh
+sha256sum -c --ignore-missing SHA256SUMS
 sudo apt install ./lexpeek_*.deb
 ```
+
+To also check that the package was built by this repository's release workflow, run `gh attestation verify lexpeek_*.deb --repo nihilmagnum/lexpeek`.
 
 On first launch GNOME asks you to choose the shortcuts, and Lexpeek downloads the recognition models for English and Russian, the default language pair.
 
